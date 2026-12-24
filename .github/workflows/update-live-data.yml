@@ -1,0 +1,35 @@
+name: Update live mountain data
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+  push:
+    paths: ["mountains/**", "scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-live-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node --test
+      - run: node scripts/fetch-live-data.mjs
+      - name: Commit refreshed data
+        run: |
+          git add data
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update live mountain data"
+          git pull --rebase && git push
