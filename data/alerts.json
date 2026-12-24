@@ -1,0 +1,93 @@
+{
+ "snoqualmie": {
+  "road": "chains",
+  "lifts": "open",
+  "power": "ok",
+  "snow": "2026-12-24",
+  "sentAt": null
+ },
+ "stevens": {
+  "road": "traction",
+  "lifts": "none",
+  "power": "ok",
+  "snow": null,
+  "sentAt": null
+ },
+ "crystal": {
+  "road": "none",
+  "lifts": null,
+  "power": "ok",
+  "snow": null,
+  "sentAt": null
+ },
+ "baker": {
+  "road": "chains",
+  "lifts": "open",
+  "power": null,
+  "snow": "2026-12-24",
+  "sentAt": null
+ },
+ "whitepass": {
+  "road": "advised",
+  "lifts": "open",
+  "power": "ok",
+  "snow": "2026-12-24",
+  "sentAt": null
+ },
+ "missionridge": {
+  "road": "advised",
+  "lifts": "none",
+  "power": "ok",
+  "snow": null,
+  "sentAt": null
+ },
+ "leavenworth": {
+  "road": "traction",
+  "lifts": "open",
+  "power": "ok",
+  "snow": null,
+  "sentAt": null
+ },
+ "spokane": {
+  "road": null,
+  "lifts": null,
+  "power": "ok",
+  "snow": null,
+  "sentAt": null
+ },
+ "fortynine": {
+  "road": null,
+  "lifts": "open",
+  "power": "ok",
+  "snow": "2026-12-24",
+  "sentAt": null
+ },
+ "bluewood": {
+  "road": null,
+  "lifts": null,
+  "power": null,
+  "snow": null,
+  "sentAt": null
+ },
+ "mountwashington": {
+  "road": "traction",
+  "lifts": "open",
+  "power": "ok",
+  "snow": "2026-12-24",
+  "sentAt": null
+ },
+ "louploup": {
+  "road": null,
+  "lifts": "none",
+  "power": "ok",
+  "snow": null,
+  "sentAt": null
+ },
+ "echo": {
+  "road": "advised",
+  "lifts": "none",
+  "power": "ok",
+  "snow": null,
+  "sentAt": null
+ }
+}
