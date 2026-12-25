@@ -21,11 +21,11 @@
   "sentAt": null
  },
  "baker": {
-  "road": "chains",
+  "road": "advised",
   "lifts": "open",
   "power": null,
   "snow": "2026-12-25",
-  "sentAt": "2026-12-25T13:13:57.412Z"
+  "sentAt": "2026-12-25T20:13:33.140Z"
  },
  "whitepass": {
   "road": "traction",
@@ -35,7 +35,7 @@
   "sentAt": "2026-12-25T18:09:32.629Z"
  },
  "missionridge": {
-  "road": "advised",
+  "road": "none",
   "lifts": "open",
   "power": "ok",
   "snow": null,
@@ -84,7 +84,7 @@
   "sentAt": null
  },
  "echo": {
-  "road": "advised",
+  "road": "none",
   "lifts": "none",
   "power": "ok",
   "snow": null,
