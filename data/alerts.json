@@ -52,8 +52,8 @@
   "road": null,
   "lifts": null,
   "power": "ok",
-  "snow": null,
-  "sentAt": null
+  "snow": "2026-12-25",
+  "sentAt": "2026-12-25T13:29:41.383Z"
  },
  "fortynine": {
   "road": null,
