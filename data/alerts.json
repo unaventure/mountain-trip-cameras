@@ -28,11 +28,11 @@
   "sentAt": "2026-12-25T20:13:33.140Z"
  },
  "whitepass": {
-  "road": "traction",
+  "road": "none",
   "lifts": "open",
   "power": "ok",
   "snow": "2026-12-24",
-  "sentAt": "2026-12-25T18:09:32.629Z"
+  "sentAt": "2026-12-25T21:00:15.228Z"
  },
  "missionridge": {
   "road": "none",
