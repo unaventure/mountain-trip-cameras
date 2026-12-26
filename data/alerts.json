@@ -8,10 +8,10 @@
  },
  "stevens": {
   "road": "chains",
-  "lifts": "none",
+  "lifts": "open",
   "power": "ok",
   "snow": "2026-12-25",
-  "sentAt": "2026-12-26T14:40:42.990Z"
+  "sentAt": "2026-12-26T15:58:32.400Z"
  },
  "crystal": {
   "road": "none",
