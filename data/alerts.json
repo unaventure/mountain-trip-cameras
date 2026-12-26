@@ -85,9 +85,9 @@
  },
  "echo": {
   "road": "traction",
-  "lifts": "none",
+  "lifts": "open",
   "power": "ok",
   "snow": null,
-  "sentAt": "2026-12-26T14:56:15.932Z"
+  "sentAt": "2026-12-26T19:05:08.844Z"
  }
 }
