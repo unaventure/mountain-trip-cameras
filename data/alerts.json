@@ -2,16 +2,16 @@
  "snoqualmie": {
   "road": "none",
   "lifts": "open",
-  "power": "out",
-  "snow": "2026-12-25",
-  "sentAt": "2026-12-25T18:40:36.917Z"
+  "power": "ok",
+  "snow": "2026-12-26",
+  "sentAt": "2026-12-26T13:07:05.992Z"
  },
  "stevens": {
   "road": "advised",
-  "lifts": "open",
+  "lifts": "none",
   "power": "ok",
   "snow": "2026-12-25",
-  "sentAt": "2026-12-25T18:40:36.948Z"
+  "sentAt": "2026-12-26T13:07:06.222Z"
  },
  "crystal": {
   "road": "none",
@@ -28,11 +28,11 @@
   "sentAt": "2026-12-25T20:13:33.140Z"
  },
  "whitepass": {
-  "road": "advised",
+  "road": "traction",
   "lifts": "open",
   "power": "ok",
   "snow": "2026-12-24",
-  "sentAt": "2026-12-25T21:00:15.228Z"
+  "sentAt": "2026-12-26T13:07:06.297Z"
  },
  "missionridge": {
   "road": "none",
@@ -59,8 +59,8 @@
   "road": null,
   "lifts": "open",
   "power": "ok",
-  "snow": "2026-12-25",
-  "sentAt": "2026-12-25T13:13:57.445Z"
+  "snow": "2026-12-26",
+  "sentAt": "2026-12-26T13:07:06.369Z"
  },
  "bluewood": {
   "road": null,
