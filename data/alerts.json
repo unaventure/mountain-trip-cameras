@@ -1,6 +1,6 @@
 {
  "snoqualmie": {
-  "road": "none",
+  "road": "advised",
   "lifts": "open",
   "power": "ok",
   "snow": "2026-12-26",
@@ -31,8 +31,8 @@
   "road": "traction",
   "lifts": "open",
   "power": "ok",
-  "snow": "2026-12-24",
-  "sentAt": "2026-12-26T13:07:06.297Z"
+  "snow": "2026-12-26",
+  "sentAt": "2026-12-26T13:38:32.427Z"
  },
  "missionridge": {
   "road": "none",
