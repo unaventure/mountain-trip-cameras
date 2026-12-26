@@ -58,9 +58,9 @@
  "fortynine": {
   "road": null,
   "lifts": "open",
-  "power": "out",
+  "power": "ok",
   "snow": "2026-12-26",
-  "sentAt": "2026-12-26T14:56:15.846Z"
+  "sentAt": "2026-12-26T21:25:42.758Z"
  },
  "bluewood": {
   "road": null,
