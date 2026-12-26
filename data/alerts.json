@@ -35,11 +35,11 @@
   "sentAt": "2026-12-26T13:38:32.427Z"
  },
  "missionridge": {
-  "road": "advised",
+  "road": "traction",
   "lifts": "open",
   "power": "ok",
   "snow": null,
-  "sentAt": "2026-12-26T14:09:48.328Z"
+  "sentAt": "2026-12-26T14:56:15.587Z"
  },
  "leavenworth": {
   "road": "chains",
@@ -58,9 +58,9 @@
  "fortynine": {
   "road": null,
   "lifts": "open",
-  "power": "ok",
+  "power": "out",
   "snow": "2026-12-26",
-  "sentAt": "2026-12-26T13:07:06.369Z"
+  "sentAt": "2026-12-26T14:56:15.846Z"
  },
  "bluewood": {
   "road": null,
@@ -84,10 +84,10 @@
   "sentAt": null
  },
  "echo": {
-  "road": "advised",
+  "road": "traction",
   "lifts": "none",
   "power": "ok",
   "snow": null,
-  "sentAt": null
+  "sentAt": "2026-12-26T14:56:15.932Z"
  }
 }
