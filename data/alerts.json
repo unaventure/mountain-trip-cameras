@@ -7,11 +7,11 @@
   "sentAt": "2026-12-26T13:07:05.992Z"
  },
  "stevens": {
-  "road": "advised",
+  "road": "chains",
   "lifts": "none",
   "power": "ok",
   "snow": "2026-12-25",
-  "sentAt": "2026-12-26T13:07:06.222Z"
+  "sentAt": "2026-12-26T14:40:42.990Z"
  },
  "crystal": {
   "road": "none",
@@ -42,11 +42,11 @@
   "sentAt": "2026-12-26T14:09:48.328Z"
  },
  "leavenworth": {
-  "road": "advised",
+  "road": "chains",
   "lifts": "open",
   "power": "ok",
   "snow": null,
-  "sentAt": "2026-12-25T18:40:36.958Z"
+  "sentAt": "2026-12-26T14:40:43.036Z"
  },
  "spokane": {
   "road": null,
