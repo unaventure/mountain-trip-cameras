@@ -35,7 +35,7 @@
   "sentAt": "2026-12-26T13:38:32.427Z"
  },
  "missionridge": {
-  "road": "none",
+  "road": "advised",
   "lifts": "none",
   "power": "ok",
   "snow": null,
@@ -84,7 +84,7 @@
   "sentAt": null
  },
  "echo": {
-  "road": "none",
+  "road": "advised",
   "lifts": "none",
   "power": "ok",
   "snow": null,
