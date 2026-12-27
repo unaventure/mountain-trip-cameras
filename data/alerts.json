@@ -43,10 +43,10 @@
  },
  "leavenworth": {
   "road": "chains",
-  "lifts": "open",
+  "lifts": "none",
   "power": "ok",
   "snow": null,
-  "sentAt": "2026-12-26T22:12:08.264Z"
+  "sentAt": "2026-12-27T01:14:56.155Z"
  },
  "spokane": {
   "road": null,
