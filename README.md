@@ -27,6 +27,7 @@ Grew out of [snoqualmie-trip-cameras](https://github.com/unaventure/snoqualmie-t
 - **The mountain in 3D, live.** Real ground, real lifts and runs. Lifts are green, amber or red as the resort reports them, chairs move on the ones that are running, and the light matches the time of day
 - **Power at the lifts.** Live outages from seven utilities, beside the lift status. The page never claims an outage closed the lifts unless the resort says so
 - **Best mountain for me.** Every mountain ranked from your address by drive time, new snow, road rules and open lifts
+- **Thursday mountain check**: which day looks best, new snow, wind, road rules and lifts. Thursdays at 7 PM, every day, or only the day you ride. No account needed
 - **Phone alerts** through [ntfy](https://ntfy.sh) when the road rule, power, lifts or snow change. No account needed
 - **Your top 4** at the top, the rest in a menu below. Each visitor can choose their own four (`top` in `mountains/index.json` sets the usual ones)
 - Lift, trail and snow report, avalanche danger, WSDOT road report, NOAA forecast and alerts
@@ -49,6 +50,8 @@ Plain HTML, CSS and JavaScript. No build step, no keys, no accounts.
 | `scripts/send-alerts.mjs` | Sends each change once. `data/alerts.json` remembers what was sent |
 | `scripts/build-trails.mjs` | Fetches lifts and runs, two mountains per refresh, only when missing or a month old |
 | `peak3d.js` | The 3D mountain. Loaded only when the page needs it |
+| `scripts/send-checks.mjs` | Sends the mountain check at 7 PM and 5:30 AM. `data/checks.json` remembers what went out |
+| `check.js` | What one mountain check says, when it is due and who gets it. Tested. |
 | `logic.js` | The Go / Caution / No-go rules, power, ranking, alerts, drive time and leave-by. Tested. |
 | `app.js`, `style.css` | The page |
 

@@ -13,7 +13,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["mountains/**", "scripts/**", "logic.js", ".github/workflows/update-live-data.yml"]
+    paths: ["mountains/**", "scripts/**", "logic.js", "check.js", ".github/workflows/update-live-data.yml"]
 
 permissions:
   contents: write
@@ -41,6 +41,9 @@ jobs:
       - run: node scripts/fetch-live-data.mjs
         if: steps.check.outputs.skip != 'yes'
       - run: node scripts/send-alerts.mjs
+        if: steps.check.outputs.skip != 'yes'
+        continue-on-error: true
+      - run: node scripts/send-checks.mjs
         if: steps.check.outputs.skip != 'yes'
         continue-on-error: true
       - run: node scripts/build-trails.mjs

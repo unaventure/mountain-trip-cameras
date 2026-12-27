@@ -1,4 +1,5 @@
 import * as L10 from "./logic.js";
+import * as CK from "./check.js";
 const { stamp, clock, duration } = L10;
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -607,6 +608,25 @@ function openAlerts() {
   $("alert-box").showModal();
 }
 
+// ---------- The mountain check: Thursday, every day, or only the day you ride ----------
+const ck = { part: "eve", wx: {} };
+async function gridOf(id) {
+  if (ck.wx[id]) return ck.wx[id];
+  const t0 = Math.floor(Date.now() / 36e5) * 36e5, r = await getJson(`https://api.weather.gov/gridpoints/${mountains[id].nws.grid}`, { headers: { Accept: "application/geo+json" } });
+  return (ck.wx[id] = { t0, wx: CK.forecast(r.properties, t0) });
+}
+async function renderCheck() {
+  const id = $("check-mtn").value, when = $("check-when").value, x = mountains[id], a = site.alerts, topic = CK.topicOf(id, a.prefix, when, ck.part), host = a.server.replace(/^https?:\/\//, ""), kind = when === "thursday" ? "outlook" : ck.part;
+  $("check-part").hidden = when === "thursday"; $("check-topic").textContent = topic; $("check-copy").textContent = "Copy";
+  $("check-app").href = `ntfy://${host}/${topic}?display=${encodeURIComponent(`${x.name} check`)}`; $("check-app").hidden = !/android/i.test(navigator.userAgent);
+  $("check-mail").hidden = !a.email; if (a.email) $("check-mail").href = `${a.email}?m=${id}`;
+  $("check-title").textContent = "Loading a real one…"; $("check-text").textContent = ""; $("check-stamp").textContent = "";
+  const g = x.nws ? await gridOf(id).catch(() => null) : null; if ($("check-topic").textContent !== topic) return;
+  const c = CK.build({ m: x, live, wx: g?.wx || null, t0: g?.t0, now: new Date(), kind });
+  $("check-title").textContent = c.title; $("check-text").textContent = CK.asText(c); $("check-stamp").textContent = "If it came right now, this is what it would say.";
+}
+function openCheck() { $("check-mtn").value = mountains[m.id].nws ? m.id : site.default; $("check-box").showModal(); renderCheck(); }
+
 // ---------- Choose a mountain ----------
 function renderLive() { renderBoard(); if (best) rerank(); mapPower(); renderPeak(); renderReport(); renderVerdict(); renderPass(); renderResortCams(); renderEssentials(); snowfall(); }
 function choose(id, push = true) {
@@ -643,6 +663,11 @@ async function init() {
   $("quick").addEventListener("click", (e) => { if (e.target.closest("#alert-open")) openAlerts(); });
   $("alert-close").addEventListener("click", () => $("alert-box").close());
   $("alert-copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("alert-topic").textContent); $("alert-copy").textContent = "Copied"; } catch { getSelection().selectAllChildren($("alert-topic")); } });
+  $("check-mtn").innerHTML = order.filter((id) => mountains[id].nws).map((id) => `<option value="${id}">${esc(mountains[id].resort)}</option>`).join("");
+  $("check-open").addEventListener("click", openCheck); $("check-close").addEventListener("click", () => $("check-box").close());
+  for (const k of ["check-mtn", "check-when"]) $(k).addEventListener("change", renderCheck);
+  $("check-part").addEventListener("click", (e) => { const b = e.target.closest("[data-part]"); if (!b) return; ck.part = b.dataset.part; for (const x of $("check-part").children) x.setAttribute("aria-pressed", String(x === b)); renderCheck(); });
+  $("check-copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("check-topic").textContent); $("check-copy").textContent = "Copied"; } catch { getSelection().selectAllChildren($("check-topic")); } });
   $("top-open").addEventListener("click", openTop); $("top-close").addEventListener("click", () => $("top-box").close());
   document.querySelector("main").addEventListener("click", (e) => { const a = e.target.closest("[data-m]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); if (a.dataset.m !== m.id) choose(a.dataset.m); $("more").open = false; scrollTo({ top: 0 }); $("mtn-name").focus({ preventScroll: true }); });
   addEventListener("popstate", () => { const id = new URLSearchParams(location.search).get("m"); choose(mountains[id] ? id : site.default, false); });

@@ -29,6 +29,7 @@
 
 <main class="wrap">
   <nav class="quick" id="quick" aria-label="Official links"></nav>
+  <p class="checkline"><strong>Get the Thursday mountain check.</strong> <span id="check-line">Which day looks best, how much snow, and what the road wants from your car.</span> <button type="button" class="primary small" id="check-open">Send it to me</button></p>
 
   <section class="mtns" aria-labelledby="mtns-h">
     <div class="section-head"><h3 id="mtns-h">Mountains today</h3><button type="button" class="small" id="top-open">Choose my top 4</button></div>
@@ -165,6 +166,23 @@
   </ol>
   <p class="meta">You’ll hear from it when the road rule changes, the power goes out or comes back at the lifts, lifts start or stop, or 6" of new snow is posted. Nights from 10 PM to 5 AM stay quiet. ntfy is a public service where anyone can post to a topic, so check this page before acting on an alert.</p>
   <div class="actions"><button type="button" class="primary" id="alert-close">Done</button><a id="alert-web" target="_blank" rel="noopener" class="btn">See past alerts</a></div>
+</dialog>
+
+<dialog id="check-box" aria-labelledby="check-h">
+  <h3 id="check-h">Get the mountain check</h3>
+  <form id="check-form" method="dialog">
+    <label class="field"><span>Mountain</span><select id="check-mtn"></select></label>
+    <label class="field"><span>When do you want it?</span><select id="check-when"><option value="thursday">Thursdays at 7 PM, for the weekend</option><option value="daily">Every day</option><optgroup label="Only the day I ride"><option value="fri">Fridays</option><option value="sat">Saturdays</option><option value="sun">Sundays</option><option value="mon">Mondays</option><option value="tue">Tuesdays</option><option value="wed">Wednesdays</option><option value="thu">Thursdays</option></optgroup></select></label>
+    <div class="seg" id="check-part" role="group" aria-label="What time" hidden><button type="button" data-part="eve" aria-pressed="true">7 PM, night before</button><button type="button" data-part="am" aria-pressed="false">5:30 AM, that day</button></div>
+  </form>
+  <div class="note-card" aria-live="polite"><b id="check-title"></b><p id="check-text"></p></div>
+  <p class="meta" id="check-stamp"></p>
+  <ol>
+    <li>Install the free ntfy app: <a href="https://apps.apple.com/us/app/ntfy/id1625396347" target="_blank" rel="noopener">iPhone</a> or <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">Android</a>. It needs no account.</li>
+    <li>In the app, add this subscription:<span class="topic"><code id="check-topic"></code><button type="button" class="small" id="check-copy">Copy</button></span><a id="check-app" class="btn small">Open it in the Android app</a></li>
+  </ol>
+  <p class="meta">Pick again to add another mountain or day. ntfy is a public service where anyone can post to a topic, so check this page before you drive.</p>
+  <div class="actions"><button type="button" class="primary" id="check-close">Done</button><a id="check-mail" class="btn" target="_blank" rel="noopener" hidden>Get it by email instead</a></div>
 </dialog>
 
 <footer><div class="wrap">

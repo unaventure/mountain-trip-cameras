@@ -244,3 +244,9 @@ h2{font-size:2.1rem}.verdict-word{font-size:3.7rem}.panel{padding:1rem}.panel.fl
 .field,.field.grow{flex:1 1 100%}form .primary{width:100%}.stats{gap:.8rem 1.6rem}.wx{gap:.7rem}.wx b{font-size:1.5rem}.map-bar{padding:.2rem 1rem .7rem}#map{height:380px}
 .quick{gap:.1rem 1rem}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* The mountain check: one line on the page, one box to set it up */
+.checkline{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:.9rem 0 1.6rem;padding:.9rem 1.1rem;border-radius:var(--r);background:var(--raise);border:1px solid var(--line)}
+.checkline strong{font:700 1.45rem/1.1 var(--cond)}.checkline span{color:#c3d3e3;flex:1 1 18rem}.checkline .small{min-height:44px}
+#check-form{display:grid;gap:.9rem;margin-top:1rem}#check-form .field select{width:100%}#check-part button{min-height:44px;flex:1}
+.note-card{margin-top:1.1rem;padding:1rem 1.15rem;border-radius:14px;background:#e9eff5;color:#0b121c}.note-card b{font-size:1.08rem}.note-card p{white-space:pre-line;margin-top:.3rem;line-height:1.5}#check-stamp{margin-top:.5rem}
