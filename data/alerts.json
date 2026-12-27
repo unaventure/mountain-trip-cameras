@@ -1,10 +1,10 @@
 {
  "snoqualmie": {
-  "road": "traction",
+  "road": "chains",
   "lifts": "open",
   "power": "ok",
   "snow": "2026-12-26",
-  "sentAt": "2026-12-27T02:48:46.126Z"
+  "sentAt": "2026-12-27T03:35:39.017Z"
  },
  "stevens": {
   "road": "chains",
@@ -43,10 +43,10 @@
  },
  "leavenworth": {
   "road": "chains",
-  "lifts": "none",
+  "lifts": "open",
   "power": "ok",
   "snow": null,
-  "sentAt": "2026-12-27T01:14:56.155Z"
+  "sentAt": "2026-12-27T03:35:39.047Z"
  },
  "spokane": {
   "road": null,
