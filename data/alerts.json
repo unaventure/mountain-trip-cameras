@@ -1,17 +1,17 @@
 {
  "snoqualmie": {
-  "road": "chains",
+  "road": "advised",
   "lifts": "open",
-  "power": "ok",
+  "power": "out",
   "snow": "2026-12-26",
-  "sentAt": "2026-12-27T03:35:39.017Z"
+  "sentAt": "2026-12-27T13:01:32.817Z"
  },
  "stevens": {
-  "road": "chains",
-  "lifts": "open",
+  "road": "advised",
+  "lifts": "none",
   "power": "ok",
   "snow": "2026-12-26",
-  "sentAt": "2026-12-26T23:45:06.256Z"
+  "sentAt": "2026-12-27T13:01:32.944Z"
  },
  "crystal": {
   "road": "advised",
@@ -42,11 +42,11 @@
   "sentAt": "2026-12-27T05:17:45.294Z"
  },
  "leavenworth": {
-  "road": "chains",
+  "road": "advised",
   "lifts": "open",
   "power": "ok",
   "snow": null,
-  "sentAt": "2026-12-27T03:35:39.047Z"
+  "sentAt": "2026-12-27T13:01:32.987Z"
  },
  "spokane": {
   "road": null,
@@ -59,8 +59,8 @@
   "road": null,
   "lifts": "open",
   "power": "ok",
-  "snow": "2026-12-26",
-  "sentAt": "2026-12-26T21:25:42.758Z"
+  "snow": "2026-12-27",
+  "sentAt": "2026-12-27T13:01:33.028Z"
  },
  "bluewood": {
   "road": null,
