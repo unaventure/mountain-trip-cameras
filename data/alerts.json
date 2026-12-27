@@ -24,15 +24,15 @@
   "road": "chains",
   "lifts": "open",
   "power": null,
-  "snow": "2026-12-26",
-  "sentAt": "2026-12-26T23:14:12.012Z"
+  "snow": "2026-12-27",
+  "sentAt": "2026-12-27T13:17:02.109Z"
  },
  "whitepass": {
   "road": "traction",
   "lifts": "open",
   "power": "ok",
-  "snow": "2026-12-26",
-  "sentAt": "2026-12-27T00:59:18.765Z"
+  "snow": "2026-12-27",
+  "sentAt": "2026-12-27T13:17:02.139Z"
  },
  "missionridge": {
   "road": "advised",
