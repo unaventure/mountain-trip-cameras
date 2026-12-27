@@ -2,9 +2,9 @@
  "snoqualmie": {
   "road": "none",
   "lifts": "open",
-  "power": "out",
+  "power": "ok",
   "snow": "2026-12-27",
-  "sentAt": "2026-12-27T15:06:04.970Z"
+  "sentAt": "2026-12-27T21:52:31.222Z"
  },
  "stevens": {
   "road": "advised",
