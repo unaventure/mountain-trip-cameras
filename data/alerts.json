@@ -10,8 +10,8 @@
   "road": "advised",
   "lifts": "none",
   "power": "ok",
-  "snow": "2026-12-26",
-  "sentAt": "2026-12-27T13:01:32.944Z"
+  "snow": "2026-12-27",
+  "sentAt": "2026-12-27T14:03:57.600Z"
  },
  "crystal": {
   "road": "advised",
@@ -36,10 +36,10 @@
  },
  "missionridge": {
   "road": "advised",
-  "lifts": "none",
+  "lifts": "open",
   "power": "ok",
   "snow": null,
-  "sentAt": "2026-12-27T05:17:45.294Z"
+  "sentAt": "2026-12-27T14:03:57.754Z"
  },
  "leavenworth": {
   "road": "advised",
