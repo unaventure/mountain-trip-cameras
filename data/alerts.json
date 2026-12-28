@@ -78,10 +78,10 @@
  },
  "louploup": {
   "road": null,
-  "lifts": "none",
+  "lifts": "open",
   "power": "ok",
   "snow": null,
-  "sentAt": null
+  "sentAt": "2026-12-28T14:23:34.166Z"
  },
  "echo": {
   "road": "none",
