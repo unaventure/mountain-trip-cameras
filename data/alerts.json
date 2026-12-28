@@ -3,15 +3,15 @@
   "road": "none",
   "lifts": "none",
   "power": "ok",
-  "snow": "2026-12-27",
-  "sentAt": "2026-12-28T00:40:37.793Z"
+  "snow": "2026-12-28",
+  "sentAt": "2026-12-28T13:04:45.076Z"
  },
  "stevens": {
   "road": "none",
-  "lifts": "open",
+  "lifts": "none",
   "power": "ok",
   "snow": "2026-12-27",
-  "sentAt": "2026-12-27T15:52:58.551Z"
+  "sentAt": "2026-12-28T13:04:45.117Z"
  },
  "crystal": {
   "road": "advised",
@@ -59,8 +59,8 @@
   "road": null,
   "lifts": "open",
   "power": "ok",
-  "snow": "2026-12-27",
-  "sentAt": "2026-12-27T13:01:33.028Z"
+  "snow": "2026-12-28",
+  "sentAt": "2026-12-28T13:04:45.132Z"
  },
  "bluewood": {
   "road": null,
