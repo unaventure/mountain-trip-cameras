@@ -8,10 +8,10 @@
  },
  "stevens": {
   "road": "none",
-  "lifts": "none",
+  "lifts": "open",
   "power": "ok",
   "snow": "2026-12-27",
-  "sentAt": "2026-12-28T13:04:45.117Z"
+  "sentAt": "2026-12-28T14:39:20.110Z"
  },
  "crystal": {
   "road": "advised",
@@ -73,8 +73,8 @@
   "road": "traction",
   "lifts": "open",
   "power": "ok",
-  "snow": "2026-12-27",
-  "sentAt": "2026-12-27T14:34:57.905Z"
+  "snow": "2026-12-28",
+  "sentAt": "2026-12-28T14:39:20.330Z"
  },
  "louploup": {
   "road": null,
