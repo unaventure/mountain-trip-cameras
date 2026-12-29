@@ -21,11 +21,11 @@
   "sentAt": null
  },
  "baker": {
-  "road": "advised",
+  "road": "traction",
   "lifts": "open",
   "power": null,
   "snow": "2026-12-27",
-  "sentAt": "2026-12-27T13:48:25.305Z"
+  "sentAt": "2026-12-29T13:08:35.186Z"
  },
  "whitepass": {
   "road": "none",
