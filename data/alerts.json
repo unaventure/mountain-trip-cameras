@@ -36,10 +36,10 @@
  },
  "missionridge": {
   "road": "none",
-  "lifts": "open",
+  "lifts": "none",
   "power": "ok",
   "snow": null,
-  "sentAt": "2026-12-28T14:07:30.419Z"
+  "sentAt": "2026-12-29T05:13:50.817Z"
  },
  "leavenworth": {
   "road": "none",
