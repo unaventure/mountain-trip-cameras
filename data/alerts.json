@@ -7,7 +7,7 @@
   "sentAt": "2026-12-28T16:59:55.168Z"
  },
  "stevens": {
-  "road": "none",
+  "road": "advised",
   "lifts": "none",
   "power": "ok",
   "snow": "2026-12-27",
@@ -42,7 +42,7 @@
   "sentAt": "2026-12-29T14:26:57.722Z"
  },
  "leavenworth": {
-  "road": "none",
+  "road": "advised",
   "lifts": "open",
   "power": "ok",
   "snow": null,
