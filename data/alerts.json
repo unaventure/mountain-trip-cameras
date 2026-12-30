@@ -28,18 +28,18 @@
   "sentAt": "2026-12-30T13:51:45.892Z"
  },
  "whitepass": {
-  "road": "traction",
+  "road": "advised",
   "lifts": "open",
   "power": "ok",
   "snow": "2026-12-27",
-  "sentAt": "2026-12-30T02:53:39.139Z"
+  "sentAt": "2026-12-30T14:22:53.225Z"
  },
  "missionridge": {
   "road": "advised",
-  "lifts": "none",
+  "lifts": "open",
   "power": "ok",
-  "snow": null,
-  "sentAt": "2026-12-30T05:15:21.184Z"
+  "snow": "2026-12-30",
+  "sentAt": "2026-12-30T14:22:53.399Z"
  },
  "leavenworth": {
   "road": "traction",
@@ -59,8 +59,8 @@
   "road": null,
   "lifts": "open",
   "power": "ok",
-  "snow": "2026-12-28",
-  "sentAt": "2026-12-28T13:04:45.132Z"
+  "snow": "2026-12-30",
+  "sentAt": "2026-12-30T14:22:53.453Z"
  },
  "bluewood": {
   "road": null,
