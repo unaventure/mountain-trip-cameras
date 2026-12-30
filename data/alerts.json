@@ -42,11 +42,11 @@
   "sentAt": "2026-12-30T14:22:53.399Z"
  },
  "leavenworth": {
-  "road": "traction",
+  "road": "advised",
   "lifts": "open",
   "power": "ok",
   "snow": null,
-  "sentAt": "2026-12-30T13:04:38.366Z"
+  "sentAt": "2026-12-30T15:24:55.154Z"
  },
  "spokane": {
   "road": null,
@@ -80,8 +80,8 @@
   "road": null,
   "lifts": "open",
   "power": "ok",
-  "snow": null,
-  "sentAt": "2026-12-28T14:23:34.166Z"
+  "snow": "2026-12-30",
+  "sentAt": "2026-12-30T15:24:55.197Z"
  },
  "echo": {
   "road": "advised",
