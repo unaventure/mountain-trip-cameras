@@ -7,11 +7,11 @@
   "sentAt": "2026-12-28T16:59:55.168Z"
  },
  "stevens": {
-  "road": "advised",
+  "road": "traction",
   "lifts": "none",
   "power": "ok",
   "snow": "2026-12-27",
-  "sentAt": "2026-12-30T00:17:23.519Z"
+  "sentAt": "2026-12-30T13:04:38.216Z"
  },
  "crystal": {
   "road": "none",
@@ -24,8 +24,8 @@
   "road": "traction",
   "lifts": "open",
   "power": null,
-  "snow": "2026-12-27",
-  "sentAt": "2026-12-29T13:08:35.186Z"
+  "snow": "2026-12-30",
+  "sentAt": "2026-12-30T13:04:38.329Z"
  },
  "whitepass": {
   "road": "traction",
@@ -42,11 +42,11 @@
   "sentAt": "2026-12-30T05:15:21.184Z"
  },
  "leavenworth": {
-  "road": "advised",
+  "road": "traction",
   "lifts": "open",
   "power": "ok",
   "snow": null,
-  "sentAt": "2026-12-27T13:01:32.987Z"
+  "sentAt": "2026-12-30T13:04:38.366Z"
  },
  "spokane": {
   "road": null,
