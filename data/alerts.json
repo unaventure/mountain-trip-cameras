@@ -8,10 +8,10 @@
  },
  "stevens": {
   "road": "advised",
-  "lifts": "open",
+  "lifts": "none",
   "power": "ok",
   "snow": "2026-12-30",
-  "sentAt": "2026-12-30T15:40:30.968Z"
+  "sentAt": "2026-12-31T13:02:11.514Z"
  },
  "crystal": {
   "road": "none",
@@ -24,8 +24,8 @@
   "road": "advised",
   "lifts": "open",
   "power": null,
-  "snow": "2026-12-30",
-  "sentAt": "2026-12-30T13:51:45.892Z"
+  "snow": "2026-12-31",
+  "sentAt": "2026-12-31T13:02:11.557Z"
  },
  "whitepass": {
   "road": "advised",
@@ -59,8 +59,8 @@
   "road": null,
   "lifts": "open",
   "power": "ok",
-  "snow": "2026-12-30",
-  "sentAt": "2026-12-30T14:22:53.453Z"
+  "snow": "2026-12-31",
+  "sentAt": "2026-12-31T13:02:11.570Z"
  },
  "bluewood": {
   "road": null,
